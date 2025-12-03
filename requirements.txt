@@ -1,0 +1,13 @@
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+joblib
+folium
+plotly
+geopy
+streamlit
+imbalanced-learn
+streamlit-folium
+jupyterlab
