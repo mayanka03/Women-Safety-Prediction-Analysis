@@ -1,0 +1,32 @@
+{
+    "cSpell.words": [
+        "dayofweek",
+        "geopy",
+        "hotspots",
+        "imblearn",
+        "ipynb",
+        "joblib",
+        "jupyterlab",
+        "matplotlib",
+        "mayanka",
+        "numpy",
+        "plotly",
+        "proba",
+        "pycache",
+        "scikit",
+        "seaborn",
+        "sourcery",
+        "streamlit",
+        "tolist",
+        "venv"
+    ],
+    "python.testing.unittestArgs": [
+        "-v",
+        "-s",
+        "./Women-Safety-Prediction",
+        "-p",
+        "*_test.py"
+    ],
+    "python.testing.pytestEnabled": false,
+    "python.testing.unittestEnabled": true
+}
